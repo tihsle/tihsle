@@ -23,7 +23,7 @@
 [PromptCrafter API](https://github.com/tihsle/PromptCrafter) <br/>
 
 ### Anthropic Claude Trouble Ticket Comment Processor
-[Ticket Comment Processor](https://github.com/tihsle/survey_processor))<br/>
+[Ticket Comment Processor](https://github.com/tihsle/survey_processor)<br/>
 
 
 ### Service Now
