@@ -22,6 +22,10 @@
 [RevealLens Code](https://github.com/tihsle/320-win25-finalproject-tihsle)<br/>
 [PromptCrafter API](https://github.com/tihsle/PromptCrafter) <br/>
 
+### Anthropic Claude Trouble Ticket Comment Processor
+[Ticket Comment Processor](https://github.com/tihsle/survey_processor))<br/>
+
+
 ### Service Now
 Company Vehicle Loaner App
 
