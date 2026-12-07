@@ -14,6 +14,7 @@
 [Naive Bayes Classifier](https://nbviewer.org/github/tihsle/AI240/blob/main/Naive%20Bayes%20Classifier%20for%20Diabetes%20Prediction2.ipynb)<br/>
 [Decision Tree Classifier](https://nbviewer.org/github/tihsle/AI240/blob/main/DecisionTrees.ipynb)<br/>
 [Neural Network](https://nbviewer.org/github/tihsle/AI240/blob/main/NeuralNetwork.ipynb)<br/>
+[Wind Power Output with XGBoost](https://nbviewer.org/github/tihsle/AI240/blob/main/wind_turbine_anomaly.ipynb)<br/>
 
 
 ### JavaScript/React
